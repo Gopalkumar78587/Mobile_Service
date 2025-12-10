@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.verification.logical.LoggerVerification
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.084 s <<< FAILURE! - in com.verification.logical.LoggerVerification
+serviceLogging  Time elapsed: 0.047 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.verification.logical.LoggerVerification.serviceLogging(LoggerVerification.java:105)
+
+serviceLogging$NoValidatorExceptions  Time elapsed: 0.016 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
+	at com.verification.logical.LoggerVerification.serviceLogging$NoValidatorExceptions(LoggerVerification.java:134)
+
+validatorLogging  Time elapsed: 0.006 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.verification.logical.LoggerVerification.validatorLogging(LoggerVerification.java:74)
+

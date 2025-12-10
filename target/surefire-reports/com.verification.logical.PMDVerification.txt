@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.verification.logical.PMDVerification
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.29 s <<< FAILURE! - in com.verification.logical.PMDVerification
+analyseCode  Time elapsed: 0.289 s  <<< ERROR!
+java.lang.IllegalAccessError: class com.verification.logical.PMDVerification tried to access private field com.verification.PMDReport.files (com.verification.logical.PMDVerification and com.verification.PMDReport are in unnamed module of loader 'app')
+	at com.verification.logical.PMDVerification.analyseCode(PMDVerification.java:54)
+
